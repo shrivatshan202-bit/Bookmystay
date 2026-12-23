@@ -6,7 +6,7 @@
 
 body {
     font-family: Arial, sans-serif;
-    background: #f5f7fa;
+    background: #f4f6fa;
     color: #222;
 }
 
@@ -31,7 +31,7 @@ nav a {
 
 .hero {
     text-align: center;
-    padding: 100px 20px;
+    padding: 85px 20px;
     background: linear-gradient(135deg, #142b4a, #3478a5);
     color: white;
 }
@@ -42,41 +42,71 @@ nav a {
 }
 
 .hero p {
-    margin-bottom: 25px;
     font-size: 18px;
 }
 
-.btn {
-    display: inline-block;
-    background: #f5b942;
+.search-section {
+    background: white;
+    max-width: 1000px;
+    margin: -35px auto 30px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+    position: relative;
+}
+
+.search-section h2 {
     color: #142b4a;
-    padding: 12px 25px;
-    text-decoration: none;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.search-section form {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.search-section input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccc;
     border-radius: 6px;
-    font-weight: bold;
+    font-size: 15px;
+}
+
+.search-section label {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: -10px;
+}
+
+.search-section button {
+    grid-column: span 2;
 }
 
 #hotels {
-    padding: 50px 8%;
+    padding: 45px 8%;
     text-align: center;
 }
 
 #hotels h2 {
-    margin-bottom: 30px;
+    color: #142b4a;
+    margin-bottom: 25px;
 }
 
 .hotel {
     background: white;
     padding: 30px;
     margin: 20px auto;
-    max-width: 450px;
-    border-radius: 10px;
+    max-width: 500px;
+    border-radius: 12px;
     box-shadow: 0 3px 12px rgba(0,0,0,0.1);
 }
 
 .hotel h3 {
     color: #142b4a;
-    margin-bottom: 15px;
+    margin-bottom: 12px;
 }
 
 .hotel p {
@@ -87,9 +117,10 @@ button {
     background: #142b4a;
     color: white;
     border: none;
-    padding: 12px 25px;
-    border-radius: 5px;
+    padding: 13px 25px;
+    border-radius: 6px;
     cursor: pointer;
+    font-size: 15px;
 }
 
 button:hover {
@@ -100,8 +131,8 @@ footer {
     background: #142b4a;
     color: white;
     text-align: center;
-    padding: 20px;
-    margin-top: 30px;
+    padding: 22px;
+    margin-top: 35px;
 }
 
 @media (max-width: 600px) {
@@ -116,5 +147,18 @@ footer {
 
     .hero h2 {
         font-size: 30px;
+    }
+
+    .search-section {
+        margin: 15px;
+        padding: 20px;
+    }
+
+    .search-section form {
+        grid-template-columns: 1fr;
+    }
+
+    .search-section button {
+        grid-column: span 1;
     }
 }
