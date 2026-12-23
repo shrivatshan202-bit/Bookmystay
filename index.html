@@ -8,47 +8,70 @@
 </head>
 <body>
 
-    <header>
-        <h1>BookMyStay</h1>
-        <nav>
-            <a href="#">Home</a>
-            <a href="#hotels">Hotels</a>
-            <a href="#contact">Contact</a>
-        </nav>
-    </header>
+<header>
+    <h1>BookMyStay</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#hotels">Hotels</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
 
-    <section class="hero">
-        <h2>Find Your Perfect Stay</h2>
-        <p>Discover comfortable hotels at affordable prices.</p>
-        <a href="#hotels" class="btn">Explore Hotels</a>
-    </section>
+<section class="hero">
+    <h2>Find Your Perfect Stay</h2>
+    <p>Discover comfortable hotels at affordable prices.</p>
+</section>
 
-    <section id="hotels">
-        <h2>Popular Hotels</h2>
+<section class="search-section">
+    <h2>Search Hotels</h2>
 
-        <div class="hotel">
-            <h3>Grand Palace Hotel</h3>
-            <p>Comfortable rooms and premium facilities.</p>
-            <p>₹2,500 / night</p>
-            <button onclick="bookHotel('Grand Palace Hotel')">
-                Book Now
-            </button>
-        </div>
+    <form onsubmit="searchHotels(event)">
+        <input type="text" id="destination"
+               placeholder="Enter destination" required>
 
-        <div class="hotel">
-            <h3>City Comfort Inn</h3>
-            <p>Affordable rooms in the city centre.</p>
-            <p>₹1,500 / night</p>
-            <button onclick="bookHotel('City Comfort Inn')">
-                Book Now
-            </button>
-        </div>
-    </section>
+        <label>Check-in</label>
+        <input type="date" id="checkin" required>
 
-    <footer id="contact">
-        <p>© 2026 BookMyStay | All Rights Reserved</p>
-    </footer>
+        <label>Check-out</label>
+        <input type="date" id="checkout" required>
 
-    <script src="script.js"></script>
+        <input type="number" id="guests"
+               min="1" max="10" value="1" required>
+
+        <button type="submit">Search Hotels</button>
+    </form>
+</section>
+
+<section id="hotels">
+    <h2>Popular Hotels</h2>
+
+    <div class="hotel" data-city="chennai">
+        <h3>Grand Palace Hotel</h3>
+        <p>Chennai</p>
+        <p>Comfortable rooms and premium facilities.</p>
+        <p>₹2,500 / night</p>
+        <button onclick="bookHotel('Grand Palace Hotel')">
+            Book Now
+        </button>
+    </div>
+
+    <div class="hotel" data-city="bangalore">
+        <h3>City Comfort Inn</h3>
+        <p>Bangalore</p>
+        <p>Affordable rooms in the city centre.</p>
+        <p>₹1,500 / night</p>
+        <button onclick="bookHotel('City Comfort Inn')">
+            Book Now
+        </button>
+    </div>
+
+</section>
+
+<footer id="contact">
+    <p>© 2026 BookMyStay | All Rights Reserved</p>
+</footer>
+
+<script src="script.js"></script>
+
 </body>
 </html>
