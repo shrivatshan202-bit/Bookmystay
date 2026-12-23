@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookMyStay - Hotel Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>BookMyStay</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#hotels">Hotels</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Find Your Perfect Stay</h2>
+        <p>Discover comfortable hotels at affordable prices.</p>
+        <a href="#hotels" class="btn">Explore Hotels</a>
+    </section>
+
+    <section id="hotels">
+        <h2>Popular Hotels</h2>
+
+        <div class="hotel">
+            <h3>Grand Palace Hotel</h3>
+            <p>Comfortable rooms and premium facilities.</p>
+            <p>₹2,500 / night</p>
+            <button onclick="bookHotel('Grand Palace Hotel')">
+                Book Now
+            </button>
+        </div>
+
+        <div class="hotel">
+            <h3>City Comfort Inn</h3>
+            <p>Affordable rooms in the city centre.</p>
+            <p>₹1,500 / night</p>
+            <button onclick="bookHotel('City Comfort Inn')">
+                Book Now
+            </button>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <p>© 2026 BookMyStay | All Rights Reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
