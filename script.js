@@ -67,3 +67,52 @@ function searchHotels(event) {
         behavior: "smooth"
     });
 }
+let selectedHotelName = "";
+
+function bookHotel(hotelName) {
+    selectedHotelName = hotelName;
+
+    document.getElementById("selectedHotel").textContent =
+        "Selected Hotel: " + hotelName;
+
+    document.getElementById("booking-section").style.display =
+        "block";
+
+    document.getElementById("confirmation").style.display =
+        "none";
+
+    document.getElementById("bookingForm").style.display =
+        "flex";
+
+    document.getElementById("booking-section").scrollIntoView({
+        behavior: "smooth"
+    });
+}
+
+function confirmBooking(event) {
+    event.preventDefault();
+
+    const name = document.getElementById("customerName").value.trim();
+    const email = document.getElementById("customerEmail").value.trim();
+    const rooms = document.getElementById("rooms").value;
+
+    if (!name || !email || !rooms) {
+        alert("Please complete all fields.");
+        return;
+    }
+
+    const bookingId = "BMS" + Date.now();
+
+    document.getElementById("bookingDetails").textContent =
+        "Booking ID: " + bookingId +
+        " | Hotel: " + selectedHotelName +
+        " | Name: " + name +
+        " | Email: " + email +
+        " | Rooms: " + rooms;
+
+    document.getElementById("bookingForm").style.display =
+        "none";
+
+    document.getElementById("confirmation").style.display =
+        "block";
+}
