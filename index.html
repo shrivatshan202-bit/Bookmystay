@@ -1,71 +1,19 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BookMyStay - Hotel Booking</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-
-<header>
-    <h1>BookMyStay</h1>
-    <nav>
-        <a href="#">Home</a>
-        <a href="#hotels">Hotels</a>
-        <a href="#contact">Contact</a>
-    </nav>
-</header>
-
-<section class="hero">
-    <h2>Find Your Perfect Stay</h2>
-    <p>Discover comfortable hotels at affordable prices.</p>
-</section>
-
-<section class="search-section">
-    <h2>Search Hotels</h2>
-
-    <form onsubmit="searchHotels(event)">
-        <input type="text" id="destination"
-               placeholder="Enter destination" required>
-
-        <label>Check-in</label>
-        <input type="date" id="checkin" required>
-
-        <label>Check-out</label>
-        <input type="date" id="checkout" required>
-
-        <input type="number" id="guests"
-               min="1" max="10" value="1" required>
-
-        <button type="submit">Search Hotels</button>
-    </form>
-</section>
-
 <section id="hotels">
-    <h2>Popular Hotels</h2>
-
-    <div class="hotel" data-city="chennai">
-        <h3>Grand Palace Hotel</h3>
-        <p>Chennai</p>
-        <p>Comfortable rooms and premium facilities.</p>
-        <p>₹2,500 / night</p>
-        <button onclick="bookHotel('Grand Palace Hotel')">
-            Book Now
-        </button>
-    </div>
-
-    <div class="hotel" data-city="bangalore">
-        <h3>City Comfort Inn</h3>
-        <p>Bangalore</p>
-        <p>Affordable rooms in the city centre.</p>
-        <p>₹1,500 / night</p>
-        <button onclick="bookHotel('City Comfort Inn')">
-            Book Now
-        </button>
-    </div>
-
+    <!-- Existing hotel details -->
 </section>
+
+<!-- NEW BOOKING FORM -->
+<section id="booking-section">
+    <!-- Booking form code -->
+</section>
+
+<footer id="contact">
+    <p>© 2026 BookMyStay | All Rights Reserved</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
 
 <footer id="contact">
     <p>© 2026 BookMyStay | All Rights Reserved</p>
